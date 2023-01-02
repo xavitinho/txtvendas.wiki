@@ -1,1 +1,3 @@
-Welcome to the txtvendas wiki!
+Nesse tutorial, eu vou ensinar a criar e colocar online um bot do Twitter que retuita automaticamente tweets que contenham palavras específicas, semelhante ao [txtvendas](https://twitter.com/txtvendas).
+
+Pra começar, saiba como [criar uma conta de desenvolvedor no Twitter](https://github.com/xavitinho/txtvendas/wiki/1.-Configurando-e-usando-a-API-do-Twitter).
