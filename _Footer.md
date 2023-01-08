@@ -1,1 +1,1 @@
-# qualquer dúvida, pode entrar em contato comigo no twitter. minhas dms estão abertas no [@txtvendas](https://twitter.com/txtvendas) e no [@xavihtec](https://twitter.com/xavihtec).
+qualquer dúvida, pode entrar em contato comigo no twitter. minhas dms estão abertas no [@txtvendas](https://twitter.com/txtvendas) e no [@xavihtec](https://twitter.com/xavihtec).
